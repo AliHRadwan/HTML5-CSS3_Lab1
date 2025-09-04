@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5-CSS3 Day1</title>
+    <link href="./images/favicon.ico" rel="icon" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="./styles/bootstrap.min.css" rel="stylesheet">
+    <link href="./styles/style.css" rel="stylesheet">
+    <script src="./scripts/bootstrap.min.js" defer></script>
+    <script src="./scripts/script.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="flex-col header">
+            <h1>Ali H. Radwan</h1>
+            <p>Web Developer</p>
+            <ul class="flex-ro nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </header>
+        <main class="content">
+            <div id="about" class="flex-col about">
+                <h4>About Me</h4>
+                <p>Highly skilled web developer specializing in PHP and Laravel, focused on delivering robust and efficient server-side applications within an innovative, growth-oriented organization.</p>
+                <img class="profile-img" src="./images/ali.jpg" alt="">
+            </div>
+            <div id="skills" class="flex-col skills">
+                <h4>Skills</h3>
+                <div class="flex-ro skill-group">
+                    <span class="skill">PHP</span>
+                    <span class="skill">Laravel</span>
+                    <span class="skill">MySQL</span>
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">HTML</span>
+                    <span class="skill">CSS</span>  
+                </div>
+            </div>
+            <div id="projects" class="flex-col projects ">
+                <h4>Projects</h3>
+                <div class="flex-ro pro-cards">
+                    <div class="flex-col pro-card">
+                        <h5>Portfolio website</h5>
+                        <p>A personal portfolio to showcase my skills and projects.</p>
+                        <a href="">View Project</a>
+                    </div>
+                    <div class="flex-col pro-card">
+                        <h5>E-commerce website</h5>
+                        <p>An online store with a modern design and seamless user experience.</p>
+                        <a href="">View Project</a>
+                    </div>
+                </div>
+            </div>
+            <div id="contact" class="flex-col contact">
+                <h4>Contact Me</h4>
+                <p class="feel-free">Feel free to reach out for collaborations or just a friendky chat.</p>
+                <p class="email">Email: alihradwan@outlook.com</p>
+                <p class="phone">Phone: +2 011 4177 4376</p>
+                <div class="flex-ro contact-links">
+                    <p>Socials: </p>
+                    <a href="https://www.linkedin.com/">LinkedIn</a> <span>|</span>
+                    <a href="https://github.com/">GitHub</a> <span>|</span>
+                    <a href="https://x.com/">Twitter</a>
+                </div>
+            </div>
+            <div class="to-top">
+                <img id="to-top" src="./images/up-arrow.png" alt="go to the top of page">
+            </div>
+        </main>
+        <footer class="flex-col footer">
+            <p>&copy; Ali H. Radwan. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

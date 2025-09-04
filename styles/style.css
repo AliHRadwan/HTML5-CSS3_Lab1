@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+
+html {
+    height: 100%;
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Open Sans", "Lato", "Inter", "Montserrat", "Roboto", sans-serif;
+    scroll-behavior: smooth;
+    min-height: 100%;
+    background-color: rgb(228, 228, 228);
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header {
+    background: linear-gradient(to bottom, rgb(66, 69, 73), rgb(34, 38, 42));
+    color: white;
+}
+
+.header h1 {
+    font-weight: bold;
+    font-size: 4rem;
+    /* margin: 0; */
+    margin-top: 5rem;
+}
+
+.header p {
+    font-size: 2rem;
+    /* margin: 0; */
+    margin-top: 1.8rem;
+}
+
+.nav-links {
+    gap: 2.4rem;
+    list-style: none;
+    padding: 0;
+    margin-top: 6rem;
+    margin-bottom: 1.6rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: white;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+}
+
+.flex-ro {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.about {
+    margin-top: 5rem;
+}
+
+.about h4 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.about p {
+    margin-top: 2rem;
+    font-size: 1.6rem;
+    width: 65%;
+    text-align: center;
+}
+
+.profile-img {
+    width: 16rem;
+    border-radius: 50%;
+    margin-top: 3rem;
+}
+
+.skills {
+    background-color: rgba(139, 139, 139, 0.1);
+    height: 15rem;
+    width: 100%;
+    margin-top: 10rem;
+    height: 23rem;
+}
+
+.skills h4 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.skill-group {
+    margin-top: 2rem;
+    gap: 5rem;
+}
+
+.skill {
+    font-size: 2rem;
+    font-weight: bold;
+    background-color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+}
+
+.projects {
+    gap: 2rem;
+    margin-top: 10rem;
+}
+
+.projects h4 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.pro-cards {
+    margin-top: 1rem;
+    gap: 5rem;
+}
+
+.pro-card {
+    width: 32rem;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+.pro-card h5 {
+    font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 1.6rem;
+}
+
+.pro-card p {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.pro-card a {
+    text-decoration: none;
+    font-size: 1.6rem;
+}
+
+.contact {
+    margin-top: 10rem;
+    font-size: 1.6rem;
+}
+
+.contact h4 {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.feel-free {
+    margin-top: 1.4rem;
+}
+
+.email {
+    margin-top: 2.4rem;
+}
+
+.phone {
+    margin-top: 1.5rem;
+}
+
+.contact-links {
+    margin-top: 1.5rem;
+    margin-bottom: 1.6rem;
+    gap: 1rem;
+}
+
+.contact-links a {
+    text-decoration: none;
+}
+
+.footer {
+    height: 5.5rem;
+    background: linear-gradient(to bottom, rgb(66, 69, 73), rgb(34, 38, 42));
+    color: white;
+}
+
+.footer p {
+    font-size: 1.6rem;
+    margin: 0;
+}
+
+.to-top {
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    margin-bottom: 3.1rem;
+    margin-right: 3.1rem;
+}
+
+.to-top img {
+    width: 6.3rem;
+    cursor: pointer;
+    transition: all 100ms ease;
+    position: absolute;
+}
+
+.to-top img:hover {
+    transform: scale(1.1);
+}
+
+
+
